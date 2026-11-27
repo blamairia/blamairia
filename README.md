@@ -155,6 +155,7 @@ I prioritize clarity, performance, and measurable business impact.
 <div align="center">
   
   **📍 BSc Computer Science • Université Badji Mokhtar de Annaba (2020-2023)**
+  **📍 Msc Complex Software Engineering  • Université Badji Mokhtar de Annaba (2023-2025)**
   
 </div>
 
